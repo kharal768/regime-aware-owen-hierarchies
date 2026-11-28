@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Raw data (download separately; see data/README.md)
+data/*.dat
+data/secom/*.data
+
+# Generated results, checkpoints and figures
+results/*
+!results/.gitkeep
+*.pkl
+*.npz
+*.npy
+*.log
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
