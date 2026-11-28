@@ -2,7 +2,7 @@
 
 This repository contains the code that reproduces the tables, figures and numbers of the paper
 
-> M. Imran. *Do Regime-Aware Sensor Hierarchies Improve Owen-Value Explanations of
+> M. Imran, Z. He, F. S. Zaidi, S. M. Anwar and X. Hu. *Do Regime-Aware Sensor Hierarchies Improve Owen-Value Explanations of
 > Fault-Detector Alarms? A Controlled, Uncertainty-Aware Evaluation.*
 
 Owen values explain a detector alarm by restricting Shapley coalitions to a sensor hierarchy.
@@ -135,7 +135,7 @@ the file names match those used in the manuscript source.
 
 ## Citation
 
-If you use this code, please cite the paper above. The DOI of the archived release will be added here.
+If you use this code, please cite the paper above. The archived release of this code is available on Zenodo: https://doi.org/10.5281/zenodo.24633210
 
 ## Licence
 
